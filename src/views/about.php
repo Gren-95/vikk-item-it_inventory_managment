@@ -33,8 +33,8 @@
 
                 <h6 class="mt-4">Quick Links:</h6>
                 <div class="list-group">
-                    <a href="https://github.com/Gren-95/inv-managment" class="list-group-item list-group-item-action">Github</a>
-                    <a href="https://github.com/Gren-95/inv-managment/issues" class="list-group-item list-group-item-action">Issue Tracker</a>
+                    <a href="https://github.com/Gren-95/vikk-item-it_inventory_managment" class="list-group-item list-group-item-action">Github</a>
+                    <a href="https://github.com/Gren-95/vikk-item-it_inventory_managment/issues" class="list-group-item list-group-item-action">Issue Tracker</a>
                     <a href="https://github.com/Gren-95" class="list-group-item list-group-item-action">Author: Gren-95</a>
                     <a href="<?php echo $_SERVER['REQUEST_SCHEME'] . '://' . $_SERVER['SERVER_NAME'] . ':8081'; ?>" class="list-group-item list-group-item-action">Database</a>
                 </div>
